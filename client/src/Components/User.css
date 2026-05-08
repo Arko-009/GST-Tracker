@@ -1,0 +1,103 @@
+.doc-card {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  background: #fff;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.doc-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.12);
+}
+
+.doc-icon {
+  font-size: 30px;
+  background: #f1f3f5;
+  padding: 10px;
+  border-radius: 10px;
+}
+.quarter-filter {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: #fff;
+  padding: 8px 12px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  margin-bottom: 20px;
+}
+
+.quarter-filter span {
+  font-size: 14px;
+  color: #555;
+   pointer-events: none;
+}
+
+.quarter-filter select {
+  border: none;
+  outline: none;
+  font-weight: 500;
+  cursor: pointer;
+  background: transparent;
+}
+
+.doc-notes {
+  display: inline-block;
+  background: #eef4ff;
+  color: #2b6cb0;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.doc-date {
+  display: inline-block;
+  background: #edf7ed;
+  color: #2f855a;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+.doc-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.doc-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.remark-box {
+  display: flex;
+  gap: 10px;
+}
+
+.remark-box input {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  font-size: 13px;
+}
+
+.remark-box button {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.remark-box button:hover {
+  background: #0056b3;
+}
